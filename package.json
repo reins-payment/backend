@@ -1,0 +1,27 @@
+{
+  "name": "reins-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Reins sponsor API, HTTP 402 paid API, and agent runner for agentic payments on Sui.",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "agent": "tsx src/agent.ts",
+    "mint": "tsx scripts/mint-usdc.ts",
+    "seed-mandate": "tsx scripts/create-demo-mandate.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.0",
+    "@mysten/sui": "^1.20.0",
+    "dotenv": "^16.4.0",
+    "fastify": "^5.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
